@@ -1,0 +1,16 @@
+AgentOverflow_Handoff.md
+.venv*/
+.env*
+*.pem
+*.key
+*.p12
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.streamlit/secrets.toml
+data/local_cases.jsonl
+results/review-work.jsonl
+build/
+dist/
+artifacts/

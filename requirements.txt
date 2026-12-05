@@ -1,0 +1,9 @@
+# Tested with Python 3.11 on macOS arm64. Pin embedding dependencies as well.
+numpy==2.4.6
+rank-bm25==0.2.2
+sentence-transformers==5.7.0
+transformers==5.26.0
+huggingface-hub==2.6.0
+torch==2.15.0
+streamlit==1.68.0
+pytest==8.4.2

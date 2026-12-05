@@ -1,0 +1,18 @@
+{"query_id":"q01","query":"ModuleNotFoundError: No module named 'requests'","group":"exact"}
+{"query_id":"q02","query":"ValueError: The truth value of an array with more than one element is ambiguous","group":"exact"}
+{"query_id":"q03","query":"json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes","group":"exact"}
+{"query_id":"q04","query":"ImportError: attempted relative import with no known parent package","group":"exact"}
+{"query_id":"q05","query":"ValueError: operands could not be broadcast together with shapes (7,3) (7,)","group":"exact"}
+{"query_id":"q06","query":"HTTP 429 Too Many Requests","group":"exact"}
+{"query_id":"q07","query":"My install succeeded in the shell but the notebook can't see that library. How do I get them on the same interpreter?","group":"paraphrase"}
+{"query_id":"q08","query":"The bot keeps calling the same tool until the workflow gives up. How do I make the workflow stop when the work is finished?","group":"paraphrase"}
+{"query_id":"q09","query":"I'm receiving the reply incrementally and the parser complains until the final bit arrives. At what point should I try to interpret the payload?","group":"paraphrase"}
+{"query_id":"q10","query":"The service says I've used up my allowance, but sending it again later doesn't help. What do I check?","group":"paraphrase"}
+{"query_id":"q11","query":"The operating system says my Python installation is managed by the OS and won't let me add my dependencies globally.","group":"paraphrase"}
+{"query_id":"q12","query":"After an upgrade, an extension compiled against my old array library no longer imports.","group":"paraphrase"}
+{"query_id":"q13","query":"tool call arguments aren't valid","group":"ambiguous"}
+{"query_id":"q14","query":"Python is using the wrong environment","group":"ambiguous"}
+{"query_id":"q15","query":"the model request was rejected even though the token is set","group":"ambiguous"}
+{"query_id":"q16","query":"two of my packages need different versions of the same dependency","group":"ambiguous"}
+{"query_id":"q17","query":"I'm getting an error when I convert my data to JSON","group":"ambiguous"}
+{"query_id":"q18","query":"why is my agent losing track of the previous turns?","group":"ambiguous"}
